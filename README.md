@@ -101,6 +101,8 @@ feature/* ──► develop (PR) ──► main (PR)
             /portfolio-cv/
 ```
 
+Production is published by Cloudflare Pages' own Git integration on every push to `main`; there is no deployment workflow for it in this repository.
+
 **CI Pipeline** (runs on every push/PR):
 
 ```
