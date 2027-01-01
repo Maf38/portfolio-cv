@@ -45,7 +45,6 @@
     "@angular/platform-browser": "^20.3.0",
     "@angular/router": "^20.3.0",
     "hero-patterns": "^2.1.0",
-    "html2pdf.js": "^0.12.1",
     "pdfmake": "^0.2.20",
     "rxjs": "~7.8.0",
     "tslib": "^2.3.0",
@@ -63,7 +62,6 @@
     "@commitlint/cli": "^20.1.0",
     "@commitlint/config-conventional": "^20.0.0",
     "@playwright/test": "^1.56.1",
-    "@types/html2pdf.js": "^0.10.0",
     "@types/jasmine": "~5.1.0",
     "@types/pdfmake": "^0.2.12",
     "@typescript-eslint/eslint-plugin": "7.11.0",
@@ -82,9 +80,14 @@
     "karma-jasmine-html-reporter": "~2.1.0",
     "postcss": "^8.5.6",
     "prettier": "^3.6.2",
-    "sonarqube-scanner": "^4.3.2",
+    "sonarqube-scanner": "^5.1.0",
     "standard-version": "^9.5.0",
     "tailwindcss": "^3.4.18",
     "typescript": "~5.9.2"
+  },
+  "overrides": {
+    "vite": "^7.3.8",
+    "tar": "^8.2.2",
+    "node-forge": "^1.4.6"
   }
 }
